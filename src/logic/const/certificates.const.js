@@ -133,14 +133,14 @@ export const data = {
             Title:'Hoja de Vida',
             Details: 'Currículum vitae de Watter. Resumen profesional y experiencia laboral en el campo de la tecnología y desarrollo de software.',
             Platform: 'Experiencias',
-            Link:'/certificates/Watter Resume.pdf',
+            Link:'/certificates/Watter_de_Aza_CV.pdf',
             Image:'/certificates/icons/resume.png'
         },
         {
             Title:'Perfil',
             Details: 'Perfil profesional. Información detallada sobre habilidades, experiencia y logros profesionales.',
             Platform: 'HackerRank',
-            Link:'/certificates/Profile.pdf',
+            Link:'/certificates/Watter_de_Aza_CV.pdf',
             Image:'/certificates/icons/resume.png'
         }
     ],
@@ -240,14 +240,14 @@ export const data = {
             Title: 'Watter\'s Resume',
             Details: 'Watter\'s professional resume. Overview of professional background and experience in technology and software development.',
             Platform: 'Experiences',
-            Link: '/certificates/Watter Resume.pdf',
+            Link: '/certificates/Watter_de_Aza_CV.pdf',
             Image: '/certificates/icons/resume.png'
         },
         {
             Title: 'Profile',
             Details: 'Professional profile. Detailed information about skills, experience, and professional achievements.',
             Platform: 'HackerRank',
-            Link: '/certificates/Profile.pdf',
+            Link: '/certificates/Watter_de_Aza_CV.pdf',
             Image: '/certificates/icons/resume.png'
         }
     ]
