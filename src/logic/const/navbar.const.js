@@ -9,7 +9,7 @@ export const NavbarInit = {
             {
                 IsDropDown: false,
                 Title: 'Hoja de Vida',
-                Link:`/certificates/Watter Resume.pdf`,
+                Link:`/certificates/Watter_de_Aza_CV.pdf`,
                 Drops:[] 
              },
              {
@@ -30,7 +30,7 @@ export const NavbarInit = {
             {
                 IsDropDown: false,
                 Title: 'Resume',
-                Link:`/certificates/Watter Resume.pdf`,
+                Link:`/certificates/Watter_de_Aza_CV.pdf`,
                 Drops:[] 
              },
              {

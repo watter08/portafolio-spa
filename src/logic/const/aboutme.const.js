@@ -2,7 +2,7 @@ export const AboutMeInfo = {
     ES:{
         title:'Sobre Mí',
         experience:[
-            'Soy un Ingeniero de Software con más de 4 años de experiencia en el desarrollo de software. Mi enfoque principal se ha centrado en el desarrollo FullStack, lo que me ha permitido trabajar en todas las capas de una aplicación, desde el frontend hasta el backend.',
+            'Soy un Ingeniero de Software con más de 5 años de experiencia en el desarrollo de software. Mi enfoque principal se ha centrado en el desarrollo FullStack, lo que me ha permitido trabajar en todas las capas de una aplicación, desde el frontend hasta el backend.',
             'En el lado del frontend, tengo experiencia sólida en el uso de lenguajes como JavaScript y sus principales frameworks y bibliotecas, incluyendo ReactJS, VueJS y Angular. He trabajado en numerosos proyectos utilizando estas tecnologías para crear interfaces de usuario interactivas y dinámicas que brindan experiencias excepcionales a los usuarios.',
             'En el lado del backend, mi experiencia se extiende a través de diferentes tecnologías. He desarrollado REST APIs utilizando el framework .NET en varias de sus versiones, utilizando C# como lenguaje principal. Además, he trabajado con Node.js para crear servicios backend escalables y eficientes.',
             'Mis habilidades también incluyen el diseño y administración de bases de datos utilizando SQL, así como la implementación y personalización de soluciones en SharePoint Online.',
@@ -56,7 +56,13 @@ export const AboutMeInfo = {
                     "En mi experiencia laboral en esta empresa de Outsourcing, me dediqué exclusivamente al cliente Claro Dominicana. Trabajé en el departamento de Activaciones, desarrollando características para facilitar la gestión, configuración y provisión de información o sistemas necesarios en el campo de las telecomunicaciones y la complejidad de los sistemas.",
                     "Durante este tiempo, utilicé tecnologías como SQL Server, Angular 8+, Vue.js y .NET para REST APIs y SOAP."
                 ]                
-            }
+            },
+            {
+                companyName: 'E&ST, S.R.L.',
+                positions: ['Ingeniero de Software'],
+                fromTo: '03/2025 - Presente',
+                goals: ['Outsourcing para Claro Dominicana, departamento de Activaciones.', 'Desarrollo y mantengo APIs REST y servicios SOAP en .NET.', 'Construyo soluciones con SQL Server, Angular y Vue.js para gestionar, configurar y provisionar información de telecomunicaciones.']
+            },
         ],
         contactInfoLabel:'Información de Contacto',
         contactInfo:{
@@ -69,7 +75,7 @@ export const AboutMeInfo = {
 
             },
             info:{
-                phone:'849 652 4484',
+                phone:'829 842 6802',
                 email:'watterdeaza@gmail.com',
                 linkdn:'https://www.linkedin.com/in/watter-de-aza-de-leon/',
                 github:'https://github.com/watter08',
@@ -80,7 +86,7 @@ export const AboutMeInfo = {
     EN:{
         title:'About Me',
         experience: [
-            'I am a Software Engineer with over 4 years of experience in software development. My main focus has been on FullStack development, which has allowed me to work on all layers of an application, from frontend to backend.',
+            'I am a Software Engineer with over 5 years of experience in software development. My main focus has been on FullStack development, which has allowed me to work on all layers of an application, from frontend to backend.',
             'On the frontend side, I have solid experience using languages such as JavaScript and its major frameworks and libraries, including ReactJS, VueJS, and Angular. I have worked on numerous projects using these technologies to create interactive and dynamic user interfaces that provide exceptional user experiences.',
             'On the backend side, my experience spans different technologies. I have developed REST APIs using the .NET framework in various versions, using C# as the main language. Additionally, I have worked with Node.js to create scalable and efficient backend services.',
             'My skills also include the design and administration of databases using SQL, as well as the implementation and customization of solutions in SharePoint Online.',
@@ -134,7 +140,13 @@ export const AboutMeInfo = {
                     "During my tenure at this Outsourcing company, I worked exclusively with Claro Dominicana. I was involved in the Activations department, developing features to facilitate management, configuration, and provision of necessary information or systems in telecommunications and system complexity.",
                     "Technologies used during this period included SQL Server, Angular 8+, Vue.js, and .NET for REST APIs and SOAP."
                 ]
-            }          
+            },
+            {
+                companyName: 'E&ST, S.R.L.',
+                positions: ['Software Engineer'],
+                fromTo: '03/2025 - Present',
+                goals: ['Outsourcing for Claro Dominicana, Activations department.', 'I develop and maintain REST APIs and SOAP services in .NET.', 'I build SQL Server, Angular and Vue.js solutions to manage, configure and provision telecom information.']
+            },
         ],
         contactInfoLabel:'Contact Information',
         contactInfo:{
@@ -147,7 +159,7 @@ export const AboutMeInfo = {
 
             },
             info:{
-                phone:'849 652 4484',
+                phone:'829 842 6802',
                 email:'watterdeaza@gmail.com',
                 linkdn:'https://www.linkedin.com/in/watter-de-aza-de-leon/',
                 github:'https://github.com/watter08',
